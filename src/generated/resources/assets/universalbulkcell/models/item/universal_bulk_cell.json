@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "universalbulkcell:item/universal_bulk_cell",
+    "layer1": "universalbulkcell:item/cell_led"
+  }
+}

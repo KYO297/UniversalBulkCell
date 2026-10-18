@@ -20,11 +20,12 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 
 @Mod(UniversalBulkCell.MODID)
+@SuppressWarnings("unused")
 public class UniversalBulkCell {
     public static final String MODID = "universalbulkcell";
 
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, MODID);
-    public static final RegistryObject<Item> CELL = ITEMS.register("universal_bulk_cell", () -> new BulkCellItem(new Item.Properties()));
+    public static final RegistryObject<BulkCellItem> CELL = ITEMS.register("universal_bulk_cell", () -> new BulkCellItem(new Item.Properties()));
     public static final RegistryObject<Item> COMPONENT = ITEMS.register("universal_bulk_component", () -> new Item(new Item.Properties()));
 
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
